@@ -1,0 +1,17 @@
+{
+  "name": "royal-cut-barber-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MERN website for Royal Cut Barber with component-based React UI and centralized data.",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix client && npm install --prefix server",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "build": "npm install --prefix client && npm install --prefix server && npm run build --prefix client",
+    "start": "npm start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
